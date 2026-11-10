@@ -1,5 +1,7 @@
 # SoulX
 
+> # NOTICE: This project is currently refactoring
+
 **An Android 17 emulator for Apple Silicon Macs, built for playing and automating games.**
 
 ![Platform](https://img.shields.io/badge/macOS-Apple%20Silicon-000000?logo=apple&logoColor=white)
